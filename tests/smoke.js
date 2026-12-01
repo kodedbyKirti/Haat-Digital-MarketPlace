@@ -1,7 +1,7 @@
 // End to end test. It talks to the gateway like a real browser would
 // and checks the order saga, refunds, idempotency, payouts and permissions.
 // Run:  docker compose --profile test run --rm tests
- 
+       
 const BASE = process.env.BASE_URL || 'http://localhost:8080';
 const ADMIN_EMAIL = process.env.ADMIN_EMAIL || 'admin@haat.local';
 const ADMIN_PASSWORD = process.env.ADMIN_PASSWORD || 'admin123';
